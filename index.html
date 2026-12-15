@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ila Al-Jannah — Modern Islamic Lifestyle App (iOS & Android)</title>
+  <style>
+    :root {
+      --bg: #071810;
+      --surface: rgba(255, 255, 255, 0.05);
+      --border: rgba(255, 255, 255, 0.12);
+      --accent: #10b981;
+      --accent-soft: rgba(16, 185, 129, 0.16);
+      --gold: #fbbf24;
+      --text: #f3f7f5;
+      --muted: #9fb3aa;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #0e2e20, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      backdrop-filter: blur(14px);
+      margin-bottom: 40px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .arabic-title {
+      font-size: 1.5rem;
+      color: var(--gold);
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      max-width: 640px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .pill {
+      padding: 8px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    h2 {
+      font-size: 1.45rem;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-bottom: 44px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .deliverables {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 40px;
+    }
+
+    .deliverables ul {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .deliverables li {
+      padding-left: 26px;
+      position: relative;
+      color: var(--text);
+    }
+
+    .deliverables li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Turnkey iOS & Android App Source Code</div>
+      <h1>Ila Al-Jannah</h1>
+      <div class="arabic-title">إلى الجنة</div>
+      <p class="subtitle">
+        A modern, liquid-glass Islamic companion app built with React Native & Expo—featuring accurate prayer times, a multi-language Quran reader, daily Azkar counters, Qibla direction, and full Light/Dark theme support.
+      </p>
+      <div class="pills">
+        <span class="pill">React Native & Expo</span>
+        <span class="pill">iOS & Android Ready</span>
+        <span class="pill">9+ Languages Supported</span>
+        <span class="pill">Light & Dark Glass UI</span>
+      </div>
+    </header>
+
+    <h2>Core App Features</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>📖 Full Quran Reader</h3>
+        <p>Browse all 114 Surahs with Uthmani Arabic script, adjustable Arabic & translation font sizes, and toggleable translations in English, Arabic Tafsir, French, Spanish, Turkish, Urdu, Indonesian, Malay, and Bengali.</p>
+      </div>
+      <div class="card">
+        <h3>🕌 Accurate Prayer Times</h3>
+        <p>Real-time Fajr, Sunrise, Dhuhr, Asr, Maghrib, and Isha calculations powered by the Adhan astronomical library with local notifications support.</p>
+      </div>
+      <div class="card">
+        <h3>📿 Morning & Evening Azkar</h3>
+        <p>Interactive digital Sibha and structured Azkar al-Sabah & al-Masaa counters with persistent progress tracking and one-tap reset.</p>
+      </div>
+      <div class="card">
+        <h3>🧭 Qibla Finder</h3>
+        <p>Clean, instant Qibla direction guidance designed for fast daily reference anywhere in the world.</p>
+      </div>
+      <div class="card">
+        <h3>✨ Liquid Glass UI & Themes</h3>
+        <p>Translucent blurred navigation bars, smooth responsive layouts, and seamless switching between Emerald Dark mode and clean Light mode.</p>
+      </div>
+      <div class="
